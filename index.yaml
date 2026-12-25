@@ -2,6 +2,16 @@ apiVersion: v1
 entries:
   code-server:
   - apiVersion: v2
+    appVersion: 4.151.0
+    created: "2026-12-25T16:33:19.096916982Z"
+    description: A Helm chart for coder/code-server
+    digest: 4e7dec306729049ca2a0c6f6ec0410d6d289cc117d1cf5154c0602f79a45d360
+    name: code-server
+    type: application
+    urls:
+    - https://github.com/darkhonor/helm-charts/releases/download/code-server-4.151.0/code-server-4.151.0.tgz
+    version: 4.151.0
+  - apiVersion: v2
     appVersion: 4.146.0
     created: "2026-11-26T08:11:40.856566815Z"
     description: A Helm chart for coder/code-server
@@ -480,6 +490,49 @@ entries:
     - https://github.com/darkhonor/helm-charts/releases/download/local-path-provisioner-v0.0.33/local-path-provisioner-v0.0.33.tgz
     version: v0.0.33
   open-webui:
+  - annotations:
+      licenses: MIT
+    apiVersion: v2
+    appVersion: v0.14.3
+    created: "2026-12-25T16:33:19.324252539Z"
+    dependencies:
+    - condition: ollama.enabled
+      import-values:
+      - child: service
+        parent: ollama.service
+      name: ollama
+      repository: https://helm.otwld.com/
+      version: 1.98.0
+    - condition: pipelines.enabled
+      import-values:
+      - child: service
+        parent: pipelines.service
+      name: pipelines
+      repository: https://helm.openwebui.com
+      version: 0.12.2
+    - condition: tika.enabled
+      name: tika
+      repository: https://apache.jfrog.io/artifactory/tika
+      version: '>=2.9.0'
+    description: "Open WebUI: A User-Friendly Web Interface for Chat Interactions
+      \U0001F44B"
+    digest: 4aa0f3a68b683bfc0f069106394d04c740b029b4e07105994dffcb66159a2b9d
+    home: https://www.openwebui.com/
+    icon: https://raw.githubusercontent.com/open-webui/open-webui/main/static/favicon.png
+    keywords:
+    - llm
+    - chat
+    - web-ui
+    - open-webui
+    name: open-webui
+    sources:
+    - https://github.com/open-webui/helm-charts
+    - https://github.com/open-webui/open-webui/pkgs/container/open-webui
+    - https://github.com/otwld/ollama-helm/
+    - https://hub.docker.com/r/ollama/ollama
+    urls:
+    - https://github.com/darkhonor/helm-charts/releases/download/open-webui-v0.14.3/open-webui-v0.14.3.tgz
+    version: v0.14.3
   - annotations:
       licenses: MIT
     apiVersion: v2
@@ -2726,4 +2779,4 @@ entries:
     urls:
     - https://github.com/darkhonor/helm-charts/releases/download/searxng-2025.9.29-77fd3ee53/searxng-2025.9.29-77fd3ee53.tgz
     version: 2025.9.29-77fd3ee53
-generated: "2026-12-25T16:32:46.688505391Z"
+generated: "2026-12-25T16:33:19.484966727Z"
