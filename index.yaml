@@ -163,6 +163,16 @@ entries:
     version: 4.108.0
   drawio:
   - apiVersion: v2
+    appVersion: 33.0.9
+    created: "2026-12-25T16:32:45.972154165Z"
+    description: A Helm chart for draw.io
+    digest: ae0a932534e5d39563c9edb02174484b09d82fe385abb486041a6977e30284c5
+    name: drawio
+    type: application
+    urls:
+    - https://github.com/darkhonor/helm-charts/releases/download/drawio-33.0.9/drawio-33.0.9.tgz
+    version: 33.0.9
+  - apiVersion: v2
     appVersion: 32.7.7
     created: "2026-11-26T08:11:10.410926158Z"
     description: A Helm chart for draw.io
@@ -373,6 +383,22 @@ entries:
     - https://github.com/darkhonor/helm-charts/releases/download/kasm-1.18.1/kasm-1.18.1.tgz
     version: 1.18.1
   local-path-provisioner:
+  - apiVersion: v1
+    appVersion: v0.0.39
+    created: "2026-12-25T16:32:46.127724779Z"
+    description: Use HostPath for persistent local storage with Kubernetes
+    digest: a8a4a31b6dbf938ff7b40b74601bf4bc418b6fc7103567e267ae3c49c996f016
+    home: https://github.com/rancher/local-path-provisioner
+    keywords:
+    - storage
+    - hostpath
+    kubeVersion: '>=1.12.0-r0'
+    name: local-path-provisioner
+    sources:
+    - https://github.com/rancher/local-path-provisioner.git
+    urls:
+    - https://github.com/darkhonor/helm-charts/releases/download/local-path-provisioner-v0.0.39/local-path-provisioner-v0.0.39.tgz
+    version: v0.0.39
   - apiVersion: v1
     appVersion: v0.0.37
     created: "2026-09-08T12:32:21.551206041Z"
@@ -1050,6 +1076,36 @@ entries:
     - https://github.com/darkhonor/helm-charts/releases/download/openrmf-1.14.00/openrmf-1.14.00.tgz
     version: 1.14.00
   searxng:
+  - annotations:
+      licenses: Apache-2.0
+    apiVersion: v2
+    appVersion: 2026.12.25-06c57d66c
+    created: "2026-12-25T16:32:46.688136452Z"
+    dependencies:
+    - condition: valkey.enabled
+      name: valkey
+      repository: https://valkey.io/valkey-helm/
+      version: 0.12.1
+    description: SearXNG is a free internet metasearch engine
+    digest: 436ef972f8929bd1e0197537c775a32fa973dd16f650b99cffb29fc4ac4d6c45
+    home: https://docs.searxng.org
+    keywords:
+    - searxng
+    - search
+    - metasearch
+    - kubernetes
+    - privacy
+    maintainers:
+    - name: darkhonor
+      url: https://www.vmhomelab.org
+    name: searxng
+    sources:
+    - https://github.com/darkhonor/helm-charts
+    - https://github.com/searxng/searxng
+    type: application
+    urls:
+    - https://github.com/darkhonor/helm-charts/releases/download/searxng-2026.12.25/searxng-2026.12.25.tgz
+    version: 2026.12.25
   - annotations:
       licenses: Apache-2.0
     apiVersion: v2
@@ -2670,4 +2726,4 @@ entries:
     urls:
     - https://github.com/darkhonor/helm-charts/releases/download/searxng-2025.9.29-77fd3ee53/searxng-2025.9.29-77fd3ee53.tgz
     version: 2025.9.29-77fd3ee53
-generated: "2026-11-26T08:12:04.072581767Z"
+generated: "2026-12-25T16:32:46.688505391Z"
